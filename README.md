@@ -8,7 +8,7 @@ Frontend engineer. Data and workflow products: catalogs, access flows, and the d
 
 Trusted AI data discovery — dual-path catalog plus human-in-the-loop access requests.
 
-[AI Search Portal live demo](https://ai-search-portal.vercel.app) · [AI Search Portal repository](https://github.com/tessOu56/ai-search-portal)
+[AI Search Portal live demo](https://ai.tess-portfolio.workers.dev/) · [AI Search Portal repository](https://github.com/tessOu56/ai-search-portal)
 
 React Router 7, React 19, OpenAPI contracts, Playwright.
 
