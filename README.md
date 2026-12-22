@@ -16,7 +16,7 @@ React Router 7, React 19, OpenAPI contracts, Playwright.
 
 Taipei and Tokyo exhibition listings in an Nx monorepo. Open a listing, then confirm on the official page or in LINE. Registration issues an e-ticket for free or pay-on-site admission. Online checkout is not offered.
 
-[Exhibition portal test demo](https://nx-event-portal.vercel.app) · [nx-playground repository](https://github.com/tessOu56/nx-playground)
+[Exhibition portal demo (Vercel test site)](https://nx-event-portal.vercel.app) · [nx-playground repository](https://github.com/tessOu56/nx-playground)
 
 Next.js, React, shared OpenAPI.
 
