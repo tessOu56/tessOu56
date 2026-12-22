@@ -1,6 +1,6 @@
 # Tess Ou
 
-Frontend engineer. Data and workflow products: catalogs, access flows, and the design-system layer they share.
+Senior Frontend Engineer. Data and workflow products: catalogs, access flows, and the design-system layer they share.
 
 ## Products
 
@@ -14,9 +14,9 @@ React Router 7, React 19, OpenAPI contracts, Playwright.
 
 ### Exhibition discovery
 
-Taipei and Tokyo exhibition listings in an Nx monorepo. Open a listing, then confirm on the official page or in LINE. Ticket checkout is retired.
+Taipei and Tokyo exhibition listings in an Nx monorepo. Open a listing, then confirm on the official page or in LINE. Registration issues an e-ticket for free or pay-on-site admission. Online checkout is not offered.
 
-[Exhibition portal live demo](https://nx-event-portal.vercel.app) · [nx-playground repository](https://github.com/tessOu56/nx-playground)
+[Exhibition portal test demo](https://nx-event-portal.vercel.app) · [nx-playground repository](https://github.com/tessOu56/nx-playground)
 
 Next.js, React, shared OpenAPI.
 
