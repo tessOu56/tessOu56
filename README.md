@@ -20,6 +20,12 @@ Taipei and Tokyo exhibition listings in an Nx monorepo. Open a listing, then con
 
 Next.js, React, shared OpenAPI.
 
+### Plinth Gallery
+
+Metalwork gallery for Metalcraft, a fictional portfolio company.
+
+[Plinth Gallery live demo](https://plinth.tess-portfolio.workers.dev/en)
+
 ## Labs
 
 Labelled sandboxes, not products.
@@ -28,7 +34,6 @@ Labelled sandboxes, not products.
 - [angular-dashboard-sandbox](https://github.com/tessOu56/angular-dashboard-sandbox) — Angular 20 ops UI (Signals, RBAC, local mock API)
 - [micro_frontends](https://github.com/tessOu56/micro_frontends) — Vite host plus a shared React UI package (not Module Federation)
 - [lakehouse-lab](https://github.com/tessOu56/lakehouse-lab) — archived 2026-11-13 (read-only). Open-data bronze ingest (MinIO, Dagster, Parquet)
-- Plinth Gallery — metalwork storefront lab. [Plinth Gallery live demo](https://metalcraft-storefront-eta.vercel.app)
 - Design system — [@is_tess on npm](https://www.npmjs.com/org/is_tess) (tokens, sdk, components, canvas; source private)
 
 [LinkedIn](https://www.linkedin.com/in/tess-ou-engineer/)
